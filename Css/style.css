@@ -1,0 +1,14 @@
+/*
+  My Coffee House - mobile-first stylesheet
+  Fonts: Lato is used for headings/navigation; Karla is used for body copy.
+*/
+
+:root {
+  --coffee: #000;
+  --paper: #f3f0e9;
+  --white: #fff;
+  --gold: #d69e3d;
+  --gold-dark: #966f2c;
+  --content-width: 1200px;
+  --side-space: clamp(0.75rem, 4.3vw, 1.25rem);
+}
